@@ -163,3 +163,4 @@
 | 2026-12-02 | - | [#-](-) | no candidate produced a working patch today | - |
 | 2026-12-03 | - | [#-](-) | no candidate produced a working patch today | - |
 | 2026-12-04 | - | [#-](-) | no candidate produced a working patch today | - |
+| 2026-12-05 | - | [#-](-) | no candidate produced a working patch today | - |
