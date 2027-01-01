@@ -190,3 +190,4 @@
 | 2026-12-29 | - | [#-](-) | no candidate produced a working patch today | - |
 | 2026-12-30 | - | [#-](-) | no candidate produced a working patch today | - |
 | 2026-12-31 | - | [#-](-) | no candidate produced a working patch today | - |
+| 2027-01-01 | - | [#-](-) | no candidate produced a working patch today | - |
